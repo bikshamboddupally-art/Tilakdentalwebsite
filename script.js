@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     
     if (!prefersReducedMotion.matches) {
-        const fadeElements = document.querySelectorAll('.fade-in');
+        const animatedElements = document.querySelectorAll('.fade-in, .slide-up, .slide-left, .slide-right');
         
         const observerOptions = {
             root: null,
@@ -57,17 +57,17 @@ document.addEventListener('DOMContentLoaded', () => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('visible');
-                    observer.unobserve(entry.target); // Optional: Stop observing once visible
+                    observer.unobserve(entry.target);
                 }
             });
         }, observerOptions);
 
-        fadeElements.forEach(el => {
+        animatedElements.forEach(el => {
             observer.observe(el);
         });
     } else {
-        // Fallback for reduced motion: make all elements visible immediately
-        document.querySelectorAll('.fade-in').forEach(el => {
+        // Fallback for reduced motion
+        document.querySelectorAll('.fade-in, .slide-up, .slide-left, .slide-right').forEach(el => {
             el.classList.add('visible');
             el.style.opacity = '1';
             el.style.transform = 'none';
