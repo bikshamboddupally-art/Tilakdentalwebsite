@@ -1,16 +1,16 @@
 :root {
-    /* Color System */
-    --clr-primary: #0EA5E9;
-    --clr-secondary: #10B981;
+    /* Color System - Power Dental (Indigo/Teal Theme) */
+    --clr-primary: #4F46E5; /* Indigo 600 */
+    --clr-secondary: #06B6D4; /* Cyan 500 */
     --clr-bg: #FFFFFF;
-    --clr-bg-light: #F8FAFC;
-    --clr-text: #0F172A;
+    --clr-bg-light: #F1F5F9; /* Slate 100 */
+    --clr-text: #1E293B; /* Slate 800 */
     --clr-text-light: #64748B;
-    --clr-accent: #E0F2FE;
-    --clr-dark-navy: #0F172A;
+    --clr-accent: #E0E7FF; /* Indigo 100 */
+    --clr-dark-navy: #0F172A; /* Slate 900 */
 
     /* Typography */
-    --font-heading: 'Poppins', sans-serif;
+    --font-heading: 'Outfit', sans-serif;
     --font-body: 'Inter', sans-serif;
 
     /* Spacing System (8px Grid) */
@@ -25,7 +25,7 @@
     --sp-12: 96px;
 
     /* UI Components */
-    --radius: 12px;
+    --radius: 24px;
     --shadow: 0px 10px 30px rgba(0,0,0,0.08);
     --transition: all 0.3s ease;
 }
